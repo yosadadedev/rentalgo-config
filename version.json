@@ -1,9 +1,9 @@
 {
   "android": {
-    "minBuild": 20,
-    "latestBuild": 20,
+    "minBuild": 21,
+    "latestBuild": 21,
     "force": false,
-    "message": "Update RentalGo v1.0.9 tersedia 🚀\n\n1. Struk cetak lebih rapi dan ringkas.\n2. Transaksi sewa lebih cepat: periode sewa cukup diatur sekali, item berikutnya otomatis memakai periode yang sama.\n3. Jaminan sewa kini bisa dicatat dengan nomor identitas (KTP, SIM, dll) atau foto bukti, dan keduanya opsional.\n\n Setelah update selesai, jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
+    "message": "Update RentalGo v1.1.0 tersedia 🚀\n\n1. Tab Disewa kini menjadi tab Aktif: menampilkan semua sewa yang belum dikembalikan (termasuk yang telat) dari semua tanggal, dan menjadi tab pertama saat membuka Transaksi.\n2. Stok unit sewa kini dihitung otomatis: cukup isi Total Unit, lalu jumlah unit Tersedia dan Disewa tampil sendiri dan kembali tersedia saat transaksi ditandai selesai.\n3. Jatuh tempo kini tepat sesuai jam sewa berakhir. Contoh: sewa 1 hari mulai 14 Des pukul 14.00 jatuh tempo 15 Des pukul 14.00.\n\n Setelah update selesai, jika ada kendala, saran, atau hal lain yang ingin disampaikan, jangan ragu untuk menghubungi admin via WhatsApp di +62859106610011.",
     "features": {
       "ads": {
         "enabled": false
